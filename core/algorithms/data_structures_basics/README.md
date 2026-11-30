@@ -336,6 +336,11 @@ Cabal is Haskell's standard package manager; it provides `cabal build`, `cabal t
 
 ---
 
+## 📚 Referencias / References
+
+- [06 — Data Structures Basics](https://yorche3.github.io/programming_languages/core/algorithms/06_Data_Structures_Basics/)
+- [Haskell documentation](https://www.haskell.org/documentation/)
+
 *[← Volver a Algorithms](../README.md)*
 
 *🌐 [github.com/yorche3/programming_languages](https://github.com/yorche3/programming_languages) · [GitHub Pages](https://yorche3.github.io/programming_languages/)*
