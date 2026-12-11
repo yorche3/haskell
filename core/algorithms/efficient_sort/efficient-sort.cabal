@@ -92,9 +92,10 @@ test-suite efficient-sort-test
     hs-source-dirs:   test
 
     -- The entrypoint to the test suite.
-    main-is:          Main.hs
+    main-is:          RunTests.hs
 
     -- Test dependencies.
     build-depends:
         base ^>=4.20.2.0,
-        efficient-sort
+        efficient-sort,
+        hspec ^>=2.11.0

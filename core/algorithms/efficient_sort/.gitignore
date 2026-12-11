@@ -1,0 +1,13 @@
+dist/
+dist-newstyle/
+*.o
+*.hi
+*.hie
+*.dyn_o
+*.dyn_hi
+*.prof
+*.hp
+*.eventlog
+.ghc.environment.*
+cabal.project.local
+cabal.project.local~
