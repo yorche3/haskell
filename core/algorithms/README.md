@@ -13,6 +13,7 @@ Los módulos de esta fase trabajan sobre listas **inmutables** (`[Int]`): ningun
 | [`naive_sort/`](naive_sort/) | [05_Naive_Sort](https://yorche3.github.io/programming_languages/core/algorithms/05_Naive_Sort/) | `cabal test` + Hspec | 21 | ✅ |
 | [`data_structures_basics/`](data_structures_basics/) | [06_Data_Structures_Basics](https://yorche3.github.io/programming_languages/core/algorithms/06_Data_Structures_Basics/) | `cabal test` + HUnit | 51 | ✅ |
 | [`data_structures_advanced/`](data_structures_advanced/) | [07_Data_Structures_Advanced](https://yorche3.github.io/programming_languages/core/algorithms/07_Data_Structures_Advanced/) | `cabal test` + Hspec | 89 | ✅ |
+| [`efficient_sort/`](efficient_sort/) | [08_Efficient_Sort](https://yorche3.github.io/programming_languages/core/algorithms/08_Efficient_Sort/) | `cabal test` + Hspec | 140 | ✅ |
 
 ---
 
@@ -33,6 +34,15 @@ algorithms/
 │   ├── data-structures-basics.cabal
 │   ├── src/
 │   ├── test/
+│   ├── CHANGELOG.md
+│   └── README.md
+├── efficient_sort/              # 08_Efficient_Sort
+│   ├── efficient-sort.cabal
+│   ├── lib/
+│   │   └── EfficientSort.hs     # quickSort, mergeSort, heapSort, redBlackTreeSort
+│   ├── test/
+│   │   ├── EfficientSortSpec.hs # 140 ejemplos
+│   │   └── RunTests.hs          # Entry point
 │   ├── CHANGELOG.md
 │   └── README.md
 └── naive_sort/                  # 05_Naive_Sort
@@ -83,6 +93,11 @@ cabal test
 
 # Data Structures Advanced Tests
 cd ../data_structures_advanced
+cabal build all --enable-tests
+cabal test
+
+# Efficient Sort Tests
+cd ../efficient_sort
 cabal build all --enable-tests
 cabal test
 ```
