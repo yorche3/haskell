@@ -188,6 +188,16 @@ spec = do
       heapBuild Nothing `shouldBe` Nothing
     it "siftDown of absent should return absent" $
       siftDown Nothing 0 0 `shouldBe` Nothing
+    it "heapBuild should keep empty and singleton sequences" $ do
+      heapBuild (Just []) `shouldBe` Just []
+      heapBuild (Just [7]) `shouldBe` Just [7]
+    it "siftDown should reject invalid bounds" $ do
+      siftDown (Just [4, 2, 1, 3]) (-1) 4 `shouldBe` Nothing
+      siftDown (Just [4, 2, 1, 3]) 4 4 `shouldBe` Nothing
+      siftDown (Just [4, 2, 1, 3]) 2 2 `shouldBe` Nothing
+      siftDown (Just [4, 2, 1, 3]) 0 5 `shouldBe` Nothing
+    it "siftDown should repair a valid call into a max-heap" $
+      fmap (isMaxHeap 3) (siftDown (Just [1, 5, 3]) 0 3) `shouldBe` Just True
     mapM_
       ( \(caseName, standardInput) -> describe caseName $ do
           it "heapBuild should keep a permutation of the input" $
